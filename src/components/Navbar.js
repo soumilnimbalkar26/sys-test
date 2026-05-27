@@ -10,36 +10,20 @@ const Navbar = () => {
   const navLinks = [
     {
       name: "Home",
-      link: "/",
+      link: "#home",
     },
     {
-      name: "Services",
-      link: "#services",
-    },
-    {
-      name: "Features",
-      link: "#features",
-    },
-    {
-      name: "Portfolio",
-      link: "#portfolio",
-    },
-    {
-      name: "Pricing",
-      link: "#pricing",
+      name: "Clients",
+      link: "#clients",
     },
     {
       name: "Testimonials",
       link: "#testimonials",
     },
     {
-      name: "FAQ",
-      link: "#faq",
-    },
-    {
       name: "Contact",
       link: "#contact",
-    },
+    }
   ];
 
   return (

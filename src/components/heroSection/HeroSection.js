@@ -31,7 +31,7 @@ const HeroSection = () => {
     { value: "120+", label: "Clients" },
   ];
   return (
-    <section className="relative overflow-hidden bg-white pt-32 pb-20">
+    <section className="relative overflow-hidden bg-white pt-32 pb-20" id="home">
       {/* Background Blur Effects */}
       {/* <div className="absolute top-0 left-0 w-72 h-72 bg-indigo-200 rounded-full blur-3xl opacity-40"></div>
       <div className="absolute bottom-0 right-0 w-72 h-72 bg-purple-200 rounded-full blur-3xl opacity-40"></div> */}
